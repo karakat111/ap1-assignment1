@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sort"
 
-	"variant25/task2/catalog"
+	"github.com/karakat111/ap1-assignment1/task2/catalog"
 )
 
 func printBooks(books []catalog.Book) {
